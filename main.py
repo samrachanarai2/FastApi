@@ -17,6 +17,12 @@ def Student():
         "Name": "Samrachana rai ",
         " Age ":"18" ,
            }
+@app.get("/student/{student_id}")
+def get_student(student_id:int):
+    return{
+        "message":"Students details",
+        "student_id":student_id
+    }
 
 @app.get("/products")
 def Products():
